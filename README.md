@@ -8,28 +8,9 @@ Ez a projekt az **Európa Kollégium Informatika-műhelyének** keretén belül 
 
 A projekt célja egy **Quadtree-alapú képtömörítési algoritmus** implementálása Python nyelven, amely rekurzív módon bontja fel a képet homogén régiókra, majd ezek alapján tömörített reprezentációt készít.
 
-A program támogatja:
-- színes (RGB) képek feldolgozását
-- tömörített kép visszaállítását
-- fázisképek generálását
-- Quadtree struktúra vizualizálását
-
----
-
 ## Működés röviden
 
 A Quadtree algoritmus a képet addig osztja 4 részre, amíg a blokkok nem lesznek elég homogének.
-
-### INPUT
-- Egy bemeneti kép (`.jpg`, `.png`, stb.)
-
-### OUTPUT
-- Tömörített kép
-- Fázisképek különböző mélységekhez
-- Quadtree fa vizualizáció
-- Statisztikai mérőszámok
-
----
 
 ## Az algoritmus lépései
 
@@ -40,19 +21,6 @@ A Quadtree algoritmus a képet addig osztja 4 részre, amíg a blokkok nem leszn
 3. Ha a variancia ≤ threshold → a blokk homogén → nem bontjuk tovább
 4. Ha nem homogén → 4 részre bontjuk (rekurzívan)
 5. A levelekből visszaépítjük a képet
-
----
-
-## Mérőszámok
-
-A program automatikusan kiszámolja:
-
-- **MSE (Mean Squared Error)** – hiba az eredeti és tömörített kép között
-- **PSNR (Peak Signal-to-Noise Ratio)** – képminőség
-- **Futási idő**
-- **Levélcsomópontok száma**
-- **Fa mélysége**
-- **Becsült tömörítési arány**
 
 ---
 Kiss Csenge<br>
